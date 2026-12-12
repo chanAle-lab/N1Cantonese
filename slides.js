@@ -1538,5 +1538,446 @@ window.TEACHER_DECKS = [
         ]
       }
     ]
+  },
+  {
+    id: "extra-02",
+    level: "extra",
+    no: "02",
+    title: "Festivals & Cultural Traditions",
+    zh: "節日與傳統",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Festivals & Cultural Traditions",
+        zh: "香港傳統節日精選",
+        tip: "Today's goal: celebrate Hong Kong's biggest traditional festivals with authentic Cantonese greetings, foods, and customs!",
+        teacher: "Highlight how Cantonese speakers exchange lucky four-character phrases (揮春/賀詞) during Lunar New Year.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Lunar New Year Greetings",
+        zh: "新年賀詞",
+        tip: "Say 恭喜發財 first, then add 身體健康 for elders or 心想事成 for friends!",
+        teacher: "Have students practise pairing two greetings smoothly in one breath.",
+        items: [
+          ["恭喜發財", "gung1 hei2 faat3 coi4", "wishing you prosperity and wealth"],
+          ["身體健康", "san1 tai2 gin6 hong1", "wishing you good health"],
+          ["心想事成", "sam1 soeng2 si6 sing4", "may all your wishes come true"],
+          ["龍馬精神", "lung4 maa5 zing1 san4", "wishing you boundless energy"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Lunar New Year Customs",
+        zh: "農曆新年習俗",
+        tip: "In Hong Kong, married couples give 利是 (red packets) to unmarried friends, kids, and service staff!",
+        teacher: "Explain that 年糕 sounds like 年高 (rising higher every year).",
+        items: [
+          ["逗利是", "dau6 lai6 si6", "receive red packets"],
+          ["行花市", "haang4 faa1 si5", "stroll the Lunar New Year flower market"],
+          ["團年飯", "tyun4 nin4 faan6", "New Year's Eve reunion dinner"],
+          ["年糕", "nin4 gou1", "sweet glutinous rice cake (New Year cake)"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Mid-Autumn & Dragon Boat",
+        zh: "中秋節與端午節",
+        tip: "During Mid-Autumn Festival, families eat 月餅, carry 燈籠, and admire the full moon together.",
+        teacher: "Compare the two festivals: autumn moon-viewing vs. summer dragon boat races.",
+        items: [
+          ["中秋節", "zung1 cau1 zit3", "Mid-Autumn Festival"],
+          ["月餅 / 燈籠", "jyut6 beng2 / dang1 lung4", "mooncake / lantern"],
+          ["端午節", "dyun1 ng5 zit3", "Dragon Boat Festival"],
+          ["糭 / 扒龍舟", "zung2 / paa4 lung4 zau1", "sticky rice dumpling / dragon boat racing"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "閱讀流利度練習",
+        tip: "Read with festive warmth and clear four-character phrase rhythm!",
+        teacher: "Ask students which festival tradition they would most like to join in Hong Kong.",
+        items: [
+          ["年三十晚食完團年飯，好多香港家庭都會去維園行花市，買年花同迎新歲。", "Nin4 saam1 sap6 maan5 sik6 jyun4 tyun4 nin4 faan6, hou2 do1 Hoeng1 gong2 gaa1 ting4 dou1 wui5 heoi3 Wai4 jyun4 haang4 faa1 si5, maai5 nin4 faa1 tung4 jing4 san1 seoi3.", "After reunion dinner on New Year's Eve, many Hong Kong families go to Victoria Park to stroll the flower market, buy blossoms, and welcome the new year."],
+          ["年初一見到親戚朋友，記得講聲恭喜發財、身體健康，仲可以開心逗利是！", "Nin4 co1 jat1 gin3 dou2 can1 cik1 pang4 jau5, gei3 dak1 gong2 seng1 gung1 hei2 faat3 coi4, san1 tai2 gin6 hong1, zung6 ho2 ji5 hoi1 sam1 dau6 lai6 si6!", "When you see relatives and friends on New Year's Day, remember to say 'Kung Hei Fat Choi' and 'good health'—and happily collect red packets!"],
+          ["端午節可以去海邊睇扒龍舟同食糭，而中秋節就會一家人賞月、食月餅同玩燈籠。", "Dyun1 ng5 zit3 ho2 ji5 heoi3 hoi2 bin1 tai2 paa4 lung4 zau1 tung4 sik6 zung2, ji4 zung1 cau1 zit3 zau6 wui5 jat1 gaa1 jan4 soeng2 jyut6, sik6 jyut6 beng2 tung4 waan2 dang1 lung4.", "At Dragon Boat Festival you can watch dragon boat races by the sea and eat zongzi, while at Mid-Autumn Festival families gaze at the moon, eat mooncakes, and play with lanterns."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Lunar New Year Plans",
+        zh: "情景對話：新年拜年",
+        tip: "Use at least two lucky greetings and mention a festival food or custom!",
+        teacher: "Have pairs role-play greeting a friend during Lunar New Year.",
+        prompt: ["Your Turn", "恭喜發財！祝你……我今年會……", "Gung1 hei2 faat3 coi4! Zuk1 nei5... Ngo5 gam1 nin2 wui5...", "Happy New Year! Wishing you... This year I will..."],
+        items: [
+          ["恭喜發財！祝你新年快樂、身體健康、心想事成！", "Gung1 hei2 faat3 coi4! Zuk1 nei5 san1 nin4 faai3 lok6, san1 tai2 gin6 hong1, sam1 soeng2 si6 sing4!", "Happy New Year! Wishing you a joyful year, good health, and all your wishes come true!", "A"],
+          ["多謝晒！祝你龍馬精神！你昨晚有冇去行花市呀？", "Do1 ze6 saai3! Zuk1 nei5 lung4 maa5 zing1 san4! Nei5 zok3 maan5 jau5 mou5 heoi3 haang4 faa1 si5 aa3?", "Thank you so much! Wishing you boundless energy! Did you go to the flower market last night?", "B"],
+          ["有呀，食完團年飯就同屋企人去行，買咗好多桃花同年糕。", "Jau5 aa3, sik6 jyun4 tyun4 nin4 faan6 zau6 tung4 uk1 kei2 jan4 heoi3 haang4, maai5 zo2 hou2 do1 tou4 faa1 tung4 nin4 gou1.", "Yes! Right after reunion dinner I went with my family and bought lots of peach blossoms and New Year cake.", "A"],
+          ["好熱鬧呀！聽日去長輩屋企拜年，仲有得逗利是添！", "Hou2 jit6 naau6 aa3! Ting1 jat6 heoi3 zoeng2 bui3 uk1 kei2 baai3 nin4, zung6 jau5 dak1 dau6 lai6 si6 tim1!", "So festive! Tomorrow when we visit elders for New Year greetings, we even get to collect red packets!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-03",
+    level: "extra",
+    no: "03",
+    title: "Travel & Emergencies Survival",
+    zh: "旅行與應急",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Travel & Emergencies Survival",
+        zh: "香港出行與應急必備",
+        tip: "Today's goal: navigate the MTR, taxis, hotels, directions, and unexpected pharmacy or clinic visits with confidence!",
+        teacher: "Remind learners that 八達通 (Octopus card) works on almost all HK transit and convenience stores.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Airport & MTR",
+        zh: "機場與港鐵",
+        tip: "Listen for 轉線 (change lines) and check 幾多號出口 (which exit number) before leaving any MTR station!",
+        teacher: "Practise asking: 請問點樣轉線？ and 邊個出口最近？",
+        items: [
+          ["港鐵 / 八達通", "Gong2 tit3 / baat3 daat6 tung1", "MTR / Octopus card"],
+          ["轉線 / 出閘", "zyun3 sin3 / ceot1 zaap6", "change lines / exit the fare gate"],
+          ["機場快線", "gei1 coeng4 faai3 sin3", "Airport Express"],
+          ["幾多號出口", "gei2 do1 hou6 ceot1 hau2", "which exit number?"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Taking a Taxi",
+        zh: "搭的士",
+        tip: "Say 唔該前面停 when you see your destination, or 有落 when riding a minibus!",
+        teacher: "Note that HK taxis are colour-coded: red (urban), green (New Territories), blue (Lantau).",
+        items: [
+          ["的士 / 跳錶", "dik1 si2 / tiu3 biu1", "taxi / taxi meter"],
+          ["唔該前面停", "m4 goi1 cin4 min6 ting4", "please stop ahead"],
+          ["有落", "jau5 lok6", "getting off here! (minibus / stop call)"],
+          ["過海隧道", "gwo3 hoi2 seoi6 dou6", "cross-harbour tunnel"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Hotel & Asking Directions",
+        zh: "酒店與問路",
+        tip: "Start politely with 唔該，請問……點去？ before asking for left, right, or straight ahead.",
+        teacher: "Drill 轉左 (turn left), 轉右 (turn right), and 一直行 (go straight).",
+        items: [
+          ["登記入住", "dang1 gei3 jap6 zyu6", "check in (at a hotel)"],
+          ["請問……點去？", "cing2 man6 ... dim2 heoi3?", "excuse me, how do I get to...?"],
+          ["轉左 / 轉右", "zyun3 zo2 / zyun3 jau6", "turn left / turn right"],
+          ["一直行", "jat1 zik6 haang4", "walk straight ahead"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Pharmacy & Emergencies",
+        zh: "藥房與緊急求助",
+        tip: "In Hong Kong, 999 is the emergency number for police, fire, and ambulance (白車).",
+        teacher: "Teach 唔舒服 (unwell) as the most useful catch-all phrase at a pharmacy or clinic.",
+        items: [
+          ["唔舒服", "m4 syu1 fuk6", "feeling unwell"],
+          ["藥房 / 診所", "joek6 fong4 / can2 so2", "pharmacy / clinic"],
+          ["唔該幫幫忙", "m4 goi1 bong1 bong1 mong4", "please help me"],
+          ["報警 / 叫白車", "bou3 ging2 / giu3 baak6 ce1", "call the police / call an ambulance"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "閱讀流利度練習",
+        tip: "Speak clearly and calmly—especially when giving taxi or emergency instructions!",
+        teacher: "Have students read each scenario as if they are really talking to a driver or passer-by.",
+        items: [
+          ["落機之後買一張八達通，坐機場快線出市區再轉港鐵，好快就到酒店登記入住。", "Lok6 gei1 zi1 hau6 maai5 jat1 zoeng1 baat3 daat6 tung1, co5 gei1 coeng4 faai3 sin3 ceot1 si5 keoi1 zoi3 zyun3 Gong2 tit3, hou2 faai3 zau6 dou3 zau2 dim3 dang1 gei3 jap6 zyu6.", "After landing, buy an Octopus card, take the Airport Express into the city, then transfer to the MTR—you'll reach your hotel to check in quickly."],
+          ["唔該師傅，行西區過海隧道去中環，到咗路口麻煩前面停。", "M4 goi1 si1 fu2, haang4 Sai1 keoi1 gwo3 hoi2 seoi6 dou6 heoi3 Zung1 waan4, dou3 zo2 lou6 hau2 maa4 faan4 cin4 min6 ting4.", "Excuse me driver, take the Western Harbour Crossing to Central, and when we reach the junction please stop ahead."],
+          ["如果覺得唔舒服，可以去附近藥房買藥，或者去診所睇醫生；緊急情況就即刻報警或叫白車。", "Jyu4 gwo2 gok3 dak1 m4 syu1 fuk6, ho2 ji5 heoi3 fu6 gan6 joek6 fong4 maai5 joek6, waak6 ze2 heoi3 can2 so2 tai2 ji1 sang1; gan2 gap1 cing4 fong3 zau6 zik1 hak1 bou3 ging2 waak6 giu3 baak6 ce1.", "If you feel unwell, you can go to a nearby pharmacy for medicine or visit a clinic; in an emergency, call the police or an ambulance right away."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Asking Directions & Finding a Pharmacy",
+        zh: "情景對話：問路去藥房",
+        tip: "Ask politely with 唔該，請問 and confirm left/right turns!",
+        teacher: "Have pairs role-play a traveller asking a local for directions to the nearest pharmacy.",
+        prompt: ["Your Turn", "唔該，請問……點去？係咪一直行再轉……？", "M4 goi1, cing2 man6... dim2 heoi3? Hai6 mai6 jat1 zik6 haang4 zoi3 zyun3...?", "Excuse me, how do I get to...? Do I walk straight and turn...?"],
+        items: [
+          ["唔該幫幫忙，我有點唔舒服，請問附近邊度有藥房呀？", "M4 goi1 bong1 bong1 mong4, ngo5 jau5 dim2 m4 syu1 fuk6, cing2 man6 fu6 gan6 bin1 dou6 jau5 joek6 fong4 aa3?", "Please help me—I'm feeling a bit unwell. Excuse me, where is there a pharmacy nearby?", "A"],
+          ["好近㗎咋！你由呢度一直行，到前面十字路口轉右就見到。", "Hou2 gan6 gaa3 zaa3! Nei5 jau4 ni1 dou6 jat1 zik6 haang4, dou3 cin4 min6 sap6 zi6 lou6 hau2 zyun3 jau6 zau6 gin3 dou2.", "It's very close! Walk straight from here, and turn right at the crossroads ahead—you'll see it.", "B"],
+          ["唔該晒！另外我想問港鐵站係咪喺左邊嗰條街？", "M4 goi1 saai3! Ling6 ngoi6 ngo5 soeng2 man6 Gong2 tit3 zaam6 hai6 mai6 hai2 zo2 bin1 go2 tiu4 gaai1?", "Thank you so much! Also, is the MTR station on that street to the left?", "A"],
+          ["係呀，轉左行兩分鐘就係B出口，好易搵！", "Hai6 aa3, zyun3 zo2 haang4 loeng5 fan1 zung1 zau6 hai6 B ceot1 hau2, hou2 ji6 wan2!", "Yes, turn left and walk two minutes to Exit B—very easy to find!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-04",
+    level: "extra",
+    no: "04",
+    title: "Tongue Twisters & Tone Drills",
+    zh: "繞口令與聲調練習",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Tongue Twisters & Tone Drills",
+        zh: "粵語聲調與繞口令挑戰",
+        tip: "Today's goal: sharpen your ear and tongue across all 6 Cantonese tones, crisp -p/-t/-k endings, gw/kw & n/l contrasts, and classic tongue twisters!",
+        teacher: "Start slow and accurate, then speed up once every tone contour is clean.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "6-Tone Minimal Pairs",
+        zh: "六聲調對比練習",
+        tip: "Chant 1-2-3-4-5-6 like a musical scale: high flat, rising, mid flat, low falling, low rising, low flat!",
+        teacher: "Have students hold each pitch steadily on 詩史試時市事 and 分粉訓焚奮份.",
+        items: [
+          ["詩 / 史 / 試", "si1 / si2 / si3", "poem / history / try (tones 1, 2, 3)"],
+          ["時 / 市 / 事", "si4 / si5 / si6", "time / market / matter (tones 4, 5, 6)"],
+          ["分 / 粉 / 訓", "fan1 / fan2 / fan3", "divide / powder / sleep (tones 1, 2, 3)"],
+          ["焚 / 奮 / 份", "fan4 / fan5 / fan6", "burn / strive / portion (tones 4, 5, 6)"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Entering Tones (-p / -t / -k)",
+        zh: "入聲韻尾 -p / -t / -k",
+        tip: "Entering tones end with an unreleased stop—close your lips (-p), tongue tip (-t), or back of throat (-k) without puffing air!",
+        teacher: "Check that students don't add an extra vowel after -p, -t, or -k.",
+        items: [
+          ["十 / 七 / 百", "sap6 / cat1 / baak3", "ten (-p) / seven (-t) / hundred (-k)"],
+          ["食 / 色 / 適", "sik6 / sik1 / sik1", "eat / colour / suitable (tones 6, 1, 1)"],
+          ["濕 / 失 / 塞", "sap1 / sat1 / sak1", "wet (-p) / lose (-t) / blocked (-k)"],
+          ["集 / 實 / 賊", "zaap6 / sat6 / caak6", "collect (-p) / solid (-t) / thief (-k)"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "gw/kw & n/l Contrasts",
+        zh: "gw/kw 與 n/l 聲母對比",
+        tip: "Round your lips for gw-/kw- (廣 gwong2 vs 講 gong2), and touch the ridge behind your teeth cleanly for n- vs l-!",
+        teacher: "Note that many HK speakers merge n- into l-, but keeping 你 nei5 distinct from 李 lei5 builds great clarity.",
+        items: [
+          ["廣 / 講", "gwong2 / gong2", "wide (gw-) / speak (g-)"],
+          ["國 / 各", "gwok3 / gok3", "country (gw-) / each (g-)"],
+          ["狂 / 抗", "kwong4 / kong3", "wild (kw-) / resist (k-)"],
+          ["你 / 李", "nei5 / lei5", "you (n-) / Lee or plum (l-)"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Classic Cantonese Tongue Twisters",
+        zh: "經典粵語繞口令",
+        tip: "Say each tongue twister three times in a row—accuracy first, speed second!",
+        teacher: "Break 入實驗室撳緊急掣 into two halves: 入實驗室 + 撳緊急掣.",
+        items: [
+          ["入實驗室撳緊急掣", "jap6 sat6 jim6 sat1 gam6 gan2 gap1 zai3", "enter the lab and press the emergency button"],
+          ["床腳撞牆角", "cong4 goek3 zong6 coeng4 gok3", "the bed leg bumps the wall corner"],
+          ["郵差叔叔送信純熟迅速", "jau4 caai1 suk1 suk1 sung3 seon3 seon4 suk6 seon3 cuk1", "the postman delivers letters skillfully and swiftly"],
+          ["掘橘掘桔骨", "gwat6 gwat1 gwat6 gat1 gwat1", "digging tangerines and digging tangerine pits"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "閱讀流利度練習",
+        tip: "Keep every tone and final stop crisp even in full sentences!",
+        teacher: "Time students on the second and third sentences for fun—without sacrificing tone accuracy.",
+        items: [
+          ["詩史試時市事，六個聲調分明，讀準聲調先至唔會講錯意思。", "Si1 si2 si3 si4 si5 si6, luk6 go3 sing1 diu6 fan1 ming4, duk6 zeon2 sing1 diu6 sin1 zi3 m4 wui5 gong2 co3 ji3 si1.", "Poems, history, trying, time, market, matters—the six tones are distinct; pronouncing tones accurately keeps you from saying the wrong meaning."],
+          ["郵差叔叔送信純熟迅速，入實驗室撳緊急掣之前記得睇清楚床腳撞牆角。", "Jau4 caai1 suk1 suk1 sung3 seon3 seon4 suk6 seon3 cuk1, jap6 sat6 jim6 sat1 gam6 gan2 gap1 zai3 zi1 cin4 gei3 dak1 tai2 cing1 co2 cong4 goek3 zong6 coeng4 gok3.", "Uncle Postman delivers mail skillfully and swiftly; before entering the lab to press the emergency button, watch out for the bed leg bumping the wall corner."],
+          ["廣東話講求聲調同韻尾，分粉訓焚奮份同十七百都要咬字清楚。", "Gwong2 dung1 waa2 gong2 kau4 sing1 diu6 tung4 wan5 mei5, fan1 fan2 fan3 fan4 fan5 fan6 tung4 sap6 cat1 baak3 dou1 jiu3 ngaau5 zi6 cing1 co2.", "Cantonese emphasizes tones and final endings—both 'fan' across all six tones and 'ten, seven, hundred' need crisp articulation."]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Tone & Tongue Twister Challenge",
+        zh: "情景對話：聲調大挑戰",
+        tip: "Challenge a partner with a minimal pair or tongue twister!",
+        teacher: "Have pairs test each other on 詩史試時市事 and 入實驗室撳緊急掣.",
+        prompt: ["Your Turn", "你試下連續讀三次：……", "Nei5 si3 haa5 lin4 zuk6 duk6 saam1 ci3: ...", "Try reading this three times in a row: ..."],
+        items: [
+          ["今日不如玩粵語聲調挑戰！你可唔可以順住讀出「詩史試時市事」？", "Gam1 jat6 bat1 jyu4 waan2 Jyut6 jyu5 sing1 diu6 tiu1 zin3! Nei5 ho2 m4 ho2 ji5 seon6 zyu6 duk6 ceot1 'si1 si2 si3 si4 si5 si6'?", "Let's play a Cantonese tone challenge today! Can you read 'si1 si2 si3 si4 si5 si6' in order?", "A"],
+          ["好呀！詩、史、試、時、市、事！六個聲調我都分得好清楚！", "Hou2 aa3! Si1, si2, si3, si4, si5, si6! Luk6 go3 sing1 diu6 ngo5 dou1 fan1 dak1 hou2 cing1 co2!", "Sure! Poem, history, try, time, market, matter! I can distinguish all six tones clearly!", "B"],
+          ["好勁喎！咁再難啲：試下快讀「入實驗室撳緊急掣」同「床腳撞牆角」！", "Hou2 ging6 wo3! Gam2 zoi3 naan4 di1: si3 haa5 faai3 duk6 'jap6 sat6 jim6 sat1 gam6 gan2 gap1 zai3' tung4 'cong4 goek3 zong6 coeng4 gok3'!", "Impressive! Then something harder: try saying 'enter the lab and press the emergency button' and 'bed leg bumps wall corner' fast!", "A"],
+          ["入實驗室撳緊急掣、床腳撞牆角——哎呀，講到最後差啲打蹻呀！", "Jap6 sat6 jim6 sat1 gam6 gan2 gap1 zai3, cong4 goek3 zong6 coeng4 gok3—ai1 jaa3, gong2 dou3 zeoi3 hau6 caa1 di1 daa2 kik1 aa3!", "Enter the lab and press the emergency button, bed leg bumps wall corner—whoops, I almost tripped over my tongue at the end!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-05",
+    level: "extra",
+    no: "05",
+    title: "Polite Etiquette & Workplace Softeners",
+    zh: "禮貌用語與職場",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Polite Etiquette & Workplace Softeners",
+        zh: "地道禮貌與職場軟化語氣",
+        tip: "Today's goal: sound naturally polite and considerate in daily Hong Kong life and workplace conversations!",
+        teacher: "Clarify the golden rule: 唔該 for actions/services/excuse me; 多謝 for gifts, compliments, or big favours.",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Everyday Courtesy",
+        zh: "日常禮貌用語",
+        tip: "Adding 晒 (saai3) at the end—like 唔該晒 or 麻煩晒—makes your gratitude feel extra warm!",
+        teacher: "Give examples of when to use 唔該 vs. 多謝.",
+        items: [
+          ["唔該", "m4 goi1", "thank you (for a service) / excuse me"],
+          ["多謝", "do1 ze6", "thank you (for a gift or compliment)"],
+          ["唔好意思", "m4 hou2 ji3 si1", "excuse me / sorry to bother you"],
+          ["麻煩晒", "maa4 faan4 saai3", "sorry for the trouble / thanks so much"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Workplace Appreciation",
+        zh: "職場溝通與感謝",
+        tip: "Say 辛苦晒 to colleagues at the end of a long shift or big project—it's the most appreciated HK office phrase!",
+        teacher: "Have students practise introducing themselves to a new team using 請多指教.",
+        items: [
+          ["辛苦晒", "san1 fu2 saai3", "thank you for your hard work"],
+          ["多多關照", "do1 do1 gwaan1 ziu3", "please look after me / guide me"],
+          ["請多指教", "cing2 do1 zi2 gaau3", "please share your advice"],
+          ["冇問題", "mou5 man6 tai4", "no problem"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Gentle Softeners",
+        zh: "委婉緩衝語氣",
+        tip: "Adding 先 (sin1) softens requests and gives everyone breathing room—like 等陣先 (wait a sec first) or 睇下點先 (let's see first)!",
+        teacher: "Demonstrate how tone of voice makes 慢慢嚟 sound warm and reassuring.",
+        items: [
+          ["唔該借借", "m4 goi1 ze3 ze3", "excuse me, coming through"],
+          ["等陣先", "dang2 zan6 sin1", "wait a moment first"],
+          ["睇下點先", "tai2 haa5 dim2 sin1", "let's see how it goes first"],
+          ["慢慢嚟", "maan6 maan2 lei4", "take your time / no rush"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "閱讀流利度練習",
+        tip: "Keep your tone warm, unhurried, and respectful!",
+        teacher: "Ask students which softener they can start using immediately at work or in shops.",
+        items: [
+          ["第一日返新工，記得同同事講聲「請多指教、多多關照」，人哋幫完你手就講「唔該晒、麻煩晒」。", "Dai6 jat1 jat6 faan1 san1 gung1, gei3 dak1 tung4 tung4 si6 gong2 seng1 'cing2 do1 zi2 gaau3, do1 do1 gwaan1 ziu3', jan4 dei6 bong1 jyun4 nei5 sau2 zau6 gong2 'm4 goi1 saai3, maa4 faan4 saai3'.", "On your first day at a new job, remember to tell colleagues 'please guide me and look after me', and when someone helps you, say 'thank you so much, sorry for the trouble'."],
+          ["喺繁忙時間行街或者搭地鐵，想行過前面可以禮貌講句「唔好意思，唔該借借」。", "Hai2 faan4 mong4 si4 gaan3 haang4 gaai1 waak6 ze2 daap3 dei6 tit3, soeng2 haang4 gwo3 cin4 min6 ho2 ji5 lai5 maau6 gong2 geoi3 'm4 hou2 ji3 si1, m4 goi1 ze3 ze3'.", "When walking or taking the MTR during rush hour, if you need to squeeze past, you can politely say 'excuse me, coming through'."],
+          ["老細問進度點樣，你可以答：「等陣先，我哋睇下點先，不過唔使急，慢慢嚟，冇問題嘅。」", "Lou5 sai3 man6 zeon3 dou6 dim2 joeng6, nei5 ho2 ji5 daap3: 'Dang2 zan6 sin1, ngo5 dei6 tai2 haa5 dim2 sin1, bat1 gwo3 m4 sai2 gap1, maan6 maan2 lei4, mou5 man6 tai4 ge3.'", "When the boss asks how progress is going, you can reply: 'One moment first, let's see how things look, but no need to rush—take it steady, no problem.'"]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: First Day & Teamwork",
+        zh: "情景對話：職場新同事",
+        tip: "Practise both polite requests and warm workplace responses!",
+        teacher: "Have pairs role-play a new colleague asking for help and receiving a supportive reply.",
+        prompt: ["Your Turn", "唔好意思，麻煩晒你…… / 冇問題，辛苦晒！", "M4 hou2 ji3 si1, maa4 faan4 saai3 nei5... / Mou5 man6 tai4, san1 fu2 saai3!", "Excuse me, sorry to trouble you... / No problem, thanks for your hard work!"],
+        items: [
+          ["大家好，我係新嚟嘅同事，以後請多指教、多多關照！", "Daai6 gaa1 hou2, ngo5 hai6 san1 lai4 ge3 tung4 si6, ji5 hau6 cing2 do1 zi2 gaau3, do1 do1 gwaan1 ziu3!", "Hello everyone, I'm the new colleague—please guide me and look after me from now on!", "A"],
+          ["歡迎歡迎！有咩唔明隨時問我，慢慢嚟唔使急。", "Fun1 jing4 fun1 jing4! Jau5 me1 m4 ming4 ceoi4 si4 man6 ngo5, maan6 maan2 lei4 m4 sai2 gap1.", "Welcome! If there's anything you're unsure about, ask me anytime—take your time, no rush.", "B"],
+          ["唔好意思，份報告可唔可以等陣先交？我想再睇下點先。", "M4 hou2 ji3 si1, fan6 bou3 gou3 ho2 m4 ho2 ji5 dang2 zan6 sin1 gaau1? Ngo5 soeng2 zoi3 tai2 haa5 dim2 sin1.", "Excuse me, could I hand in the report in a little bit? I'd like to review how it looks first.", "A"],
+          ["冇問題！做完再同我講就得，今日辛苦晒你喇！", "Mou5 man6 tai4! Zou6 jyun4 zoi3 tung4 ngo5 gong2 zau6 dak1, gam1 jat6 san1 fu2 saai3 nei5 laa3!", "No problem! Just let me know once you're done—thanks for your hard work today!", "B"]
+        ]
+      }
+    ]
+  },
+  {
+    id: "extra-06",
+    level: "extra",
+    no: "06",
+    title: "Real-Life Responses & HK Slang",
+    zh: "地道回應與港式潮語",
+    homework: [],
+    slides: [
+      {
+        kind: "intro",
+        title: "Real-Life Responses & HK Slang",
+        zh: "港式日常反應與潮語",
+        tip: "Today's goal: react naturally like a Hong Konger with authentic everyday responses, casual shrugs, and popular HK slang!",
+        teacher: "Remind learners that sentence-final particles (咩, 㗎, 掛, 啦) carry all the emotion!",
+        items: []
+      },
+      {
+        kind: "vocab",
+        title: "Everyday Reactions",
+        zh: "自然反應",
+        tip: "Notice the rising surprise in 係咩？ (really?), 真係㗎？ (for real?), and 唔係掛？ (no way!).",
+        teacher: "Have students exaggerate the surprised vs. relieved intonation on 搞掂！",
+        items: [
+          ["係咩？", "hai6 me1?", "oh really? / is that so?"],
+          ["真係㗎？", "zan1 hai6 gaa3?", "for real? / seriously?"],
+          ["唔係掛？", "m4 hai6 gwaa3?", "no way! / you're kidding?"],
+          ["搞掂！", "gaau2 dim6!", "all sorted! / done!"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Casual Agreeing & Shrugging",
+        zh: "隨意回應",
+        tip: "冇所謂 is your go-to easygoing answer when friends ask where to eat!",
+        teacher: "Contrast 應該係 (probably yes) with 睇情況 (depends).",
+        items: [
+          ["冇所謂", "mou5 so2 wai6", "I don't mind / either way is fine"],
+          ["睇情況", "tai2 cing4 fong3", "depends on the situation"],
+          ["應該係", "jing1 goi1 hai6", "I think so / probably"],
+          ["算啦", "syun3 laa1", "never mind / forget it"]
+        ]
+      },
+      {
+        kind: "vocab",
+        title: "Popular HK Expressions",
+        zh: "常用港式潮語",
+        tip: "hea (he3) is one of Hong Kong's most iconic words—chilling out, lazing around, or taking it super easy!",
+        teacher: "Explain that 好正 works for food, music, movies, and great plans alike.",
+        items: [
+          ["好正", "hou2 zeng3", "awesome / super good"],
+          ["勁呀", "ging6 aa3", "impressive! / amazing!"],
+          ["笑死", "siu3 sei2", "hilarious / dying of laughter"],
+          ["hea", "he3", "chill / laze around / slack off"]
+        ]
+      },
+      {
+        kind: "fluency",
+        title: "Reading Fluency",
+        zh: "閱讀流利度練習",
+        tip: "Deliver these with relaxed, expressive Hong Kong conversational energy!",
+        teacher: "Have students act out the reactions rather than reading flatly.",
+        items: [
+          ["「你聽日真係唔使返工？」——「係咩？冇理由呀！唔係掛，原來係公眾假期，真係好正！」", "'Nei5 ting1 jat6 zan1 hai6 m4 sai2 faan1 gung1?' — 'Hai6 me1? Mou5 lei5 jau4 aa3! M4 hai6 gwaa3, jyun4 loi4 hai6 gung1 zung3 gaa3 kei4, zan1 hai6 hou2 zeng3!'", "'You really don't have to work tomorrow?' — 'Oh really? No way! You're kidding—it's actually a public holiday? Awesome!'"],
+          ["今晚食邊間餐廳我冇所謂，睇情況再決定啦；如果間鋪太多人排隊就算啦。", "Gam1 maan5 sik6 bin1 gaan1 caan1 teng1 ngo5 mou5 so2 wai6, tai2 cing4 fong3 zoi3 kyut3 ding6 laa1; jyu4 gwo2 gaan1 pou3 taai3 do1 jan4 paai4 deoi2 zau6 syun3 laa1.", "I don't mind which restaurant we eat at tonight—let's decide depending on the situation; if the queue is too long, forget it."],
+          ["搞掂晒啲功課之後，週末最啱約埋朋友去café hea下、傾下計，笑死我喇！", "Gaau2 dim6 saai3 di1 gung1 fo3 zi1 hau6, zau1 mut6 zeoi3 ngaam1 joek3 maai4 pang4 jau5 heoi3 café he3 haa5, king1 haa5 gai2, siu3 sei2 ngo5 laa3!", "Once all the homework is sorted, the weekend is perfect for meeting friends to chill at a café and chat—I'm dying of laughter!"]
+        ]
+      },
+      {
+        kind: "dialogue",
+        title: "Conversation: Weekend Plans with Friends",
+        zh: "情景對話：週末hea下",
+        tip: "React naturally with 係咩, 冇所謂, 好正, or hea!",
+        teacher: "Have pairs improvise a casual chat about weekend plans using at least three slang/reaction phrases.",
+        prompt: ["Your Turn", "真係㗎？我冇所謂呀，不如去……hea下！", "Zan1 hai6 gaa3? Ngo5 mou5 so2 wai6 aa3, bat1 jyu4 heoi3... he3 haa5!", "For real? I don't mind—how about we go... and chill!"],
+        items: [
+          ["我啱啱搞掂晒成個星期嘅project，終於可以放假喇！", "Ngo5 ngaam1 ngaam1 gaau2 dim6 saai3 seng4 go3 sing1 kei4 ge3 project, zung1 jyu1 ho2 ji5 fong3 gaa3 laa3!", "I just finished the whole week's project—finally time for a break!", "A"],
+          ["勁呀！咁快手？你週末打算做咩呀？", "Ging6 aa3! Gam3 faai3 sau2? Nei5 zau1 mut6 daa2 syun3 zou6 me1 aa3?", "Amazing! That fast? What are you planning to do this weekend?", "B"],
+          ["應該係去海邊hea下或者飲咖啡，你去唔去呀？", "Jing1 goi1 hai6 heoi3 hoi2 bin1 he3 haa5 waak6 ze2 jam2 gaa3 fe1, nei5 heoi3 m4 heoi3 aa3?", "Probably going to chill by the waterfront or grab coffee—want to come?", "A"],
+          ["好正喎！我去邊都冇所謂，睇情況再約時間啦！", "Hou2 zeng3 wo3! Ngo5 heoi3 bin1 dou1 mou5 so2 wai6, tai2 cing4 fong3 zoi3 joek3 si4 gaan3 laa1!", "Sounds awesome! I don't mind where we go—let's see how things look and set a time!", "B"]
+        ]
+      }
+    ]
   }
 ];
