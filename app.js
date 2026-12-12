@@ -3554,11 +3554,12 @@
             <span class="hint">${esc(t.contour)} · ${esc(t.ex[2])}</span>
           </button>`).join("")}</div>
       </section>
-      <section class="py-section no-print" aria-labelledby="listen-h">
-        <h2 id="listen-h" class="py-h2">Listening &amp; Tone Trainer <span class="zh">聽辨練習</span></h2>
-        <p class="muted">Train your ear on real Levels 1–6 words: distinguish the 6 Cantonese tones and tricky initial/final contrasts.</p>
-        <div class="listen-box" data-listen-box></div>
-      </section>
+      <details class="learn-sec py-section no-print" id="listen-trainer">
+        ${secHead("耳", "listen-h", "Listening & Tone Trainer", "聽辨練習", "Train your ear on real Levels 1–6 words: distinguish the 6 Cantonese tones and tricky initial/final contrasts.")}
+        <div class="sec-body">
+          <div class="listen-box" data-listen-box></div>
+        </div>
+      </details>
       <section class="py-section" aria-labelledby="ini-h">
         <div class="py-section-head">
           <h2 id="ini-h" class="py-h2">Initials <span class="zh">聲母</span></h2>
