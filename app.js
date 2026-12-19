@@ -2876,6 +2876,7 @@
       startWarmup(decks, dIdx);
     }
   }
+  function getDecksForLevel(lvl) {
     return (window.TEACHER_DECKS || []).filter((d) => (d.level || "c1") === lvl);
   }
   const SLIDE_KIND_LABELS = {
